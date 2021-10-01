@@ -1,0 +1,1 @@
+Bienvenue sur les conditions et termes de Dellocash
